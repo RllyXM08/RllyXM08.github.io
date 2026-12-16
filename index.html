@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hilqya M. Kabemba – Junior Developer</title>
+  <meta name="description" content="Portfolio of Hilqya Kabemba Mupoyi, Computer Programming student at Collège La Cité (Ottawa): projects in C#, ASP.NET Core, Blazor, SQL Server and Android.">
+  <meta property="og:title" content="Hilqya M. Kabemba – Junior Developer">
+  <meta property="og:description" content="Computer Programming student at Collège La Cité. Projects in C#, ASP.NET Core, Blazor, SQL Server and Android.">
+  <meta property="og:image" content="https://rllyxm08.github.io/assets/images/photo-hilqya.jpg">
+  <meta property="og:url" content="https://rllyxm08.github.io/">
+  <link rel="canonical" href="https://rllyxm08.github.io/">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=9">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Hilqya M. Kabemba – home">
+        <span class="brand__logo">&lt;HKM /&gt;</span>
+        <span class="brand__sep" aria-hidden="true"></span>
+        <span class="brand__name">Hilqya M. Kabemba</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="#top" class="nav__link is-active" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" class="nav__link" data-i18n="nav.about">About</a></li>
+          <li><a href="#projects" class="nav__link" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#skills" class="nav__link" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#journey" class="nav__link" data-i18n="nav.journey">Journey</a></li>
+          <li><a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--outline btn--sm cv-link" href="assets/cv/CV_Hilqya_Kabemba_Mupoyi_EN.pdf" download data-i18n-aria="cta.cv" aria-label="Download CV">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+          <span data-i18n="cta.cv">Download CV</span>
+        </a>
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Afficher le site en français">
+          <span class="lang-toggle__opt" data-lang="en">EN</span>
+          <span class="lang-toggle__opt" data-lang="fr">FR</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">
+          <span class="sr-only" data-i18n="nav.menu">Menu</span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="badge"><span class="badge__dot" aria-hidden="true"></span><span data-i18n="hero.badge">Open to internships &amp; part-time roles</span></p>
+          <h1 class="hero__title">Hilqya M. <span class="accent">Kabemba</span></h1>
+          <p class="hero__role" data-i18n="hero.role">Junior Developer &amp; Tech Entrepreneur</p>
+          <p class="hero__lead" data-i18n="hero.lead">Computer Programming student at Collège La Cité in Ottawa. I build web and mobile applications in C# and Android, and I care about software that is reliable, secure and useful to real people.</p>
+          <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg>
+              <span data-i18n="cta.projects">View my projects</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--outline">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span data-i18n="cta.contact">Contact me</span>
+            </a>
+            <button type="button" class="btn btn--ghost" data-open-cv>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+              <span data-i18n="cta.viewCv">View my CV</span>
+            </button>
+          </div>
+          <ul class="socials" aria-label="Links">
+            <li><a class="social" href="https://github.com/RllyXM08" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            </a></li>
+            <li><a class="social" href="https://www.linkedin.com/in/hilqya-mupoyi-8a751142a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63V21h-4V9.75Z"/></svg>
+            </a></li>
+            <li><a class="social" href="mailto:hilqyamupoyi08@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="icon"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <figure class="hero__photo">
+          <div class="photo-frame">
+            <img src="assets/images/photo-hilqya.jpg" alt="Portrait of Hilqya M. Kabemba" width="564" height="564" data-i18n-alt="hero.photoAlt">
+          </div>
+        </figure>
+      </div>
+
+      <div class="container">
+        <ul class="stats">
+          <li class="stat">
+            <svg class="icon stat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg>
+            <div><strong class="stat__value">6</strong><span class="stat__label" data-i18n="stats.projects">projects presented</span></div>
+          </li>
+          <li class="stat">
+            <svg class="icon stat__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg>
+            <div><strong class="stat__value">FR · EN</strong><span class="stat__label" data-i18n="stats.languages">French &amp; English</span></div>
+          </li>
+          <li class="stat">
+            <svg class="icon stat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+            <div><strong class="stat__value">DEC</strong><span class="stat__label" data-i18n="stats.dec">in progress – La Cité</span></div>
+          </li>
+          <li class="stat">
+            <svg class="icon stat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/></svg>
+            <div><strong class="stat__value">1</strong><span class="stat__label" data-i18n="stats.startup">startup project</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__text">
+          <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+          <h2 class="section__title" id="about-title" data-i18n="about.title">About me</h2>
+          <p data-i18n="about.p1">I'm a Computer Programming student (college diploma, DEC) at Collège La Cité, with a strong interest in software development, artificial intelligence and tech entrepreneurship.</p>
+          <p data-i18n="about.p2">Before coding full time, I worked in customer service, administration and project coordination in South Africa and the DR Congo. That taught me to listen, stay organized and deliver. Today I turn ideas into concrete products, like Lungeni, a school management platform designed for schools in Kinshasa.</p>
+          <ul class="pillars">
+            <li class="pillar">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg>
+              <div><strong data-i18n="about.pillar1">Build</strong><span data-i18n="about.pillar1d">Reliable, tested solutions</span></div>
+            </li>
+            <li class="pillar">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1.1 1.3 1.1 2.2h5c0-.9.5-1.7 1.1-2.2A6 6 0 0 0 12 3Z"/></svg>
+              <div><strong data-i18n="about.pillar2">Create value</strong><span data-i18n="about.pillar2d">Software that solves real problems</span></div>
+            </li>
+            <li class="pillar">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+              <div><strong data-i18n="about.pillar3">Lead</strong><span data-i18n="about.pillar3d">Impact projects, from idea to launch</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="glance" aria-labelledby="glance-title">
+          <h3 class="glance__title" id="glance-title" data-i18n="glance.title">At a glance</h3>
+          <dl class="glance__list">
+            <div><dt data-i18n="glance.study">Studies</dt><dd data-i18n="glance.studyV">DEC in Computer Programming – Collège La Cité</dd></div>
+            <div><dt data-i18n="about.based">Based in</dt><dd>Gatineau / Ottawa</dd></div>
+            <div><dt data-i18n="about.languages">Languages</dt><dd data-i18n="about.languagesV">French (native) · English (good spoken and written)</dd></div>
+            <div><dt data-i18n="glance.focus">Areas</dt><dd data-i18n="glance.focusV">Web (C# / ASP.NET Core) · Mobile (Android)</dd></div>
+            <div><dt data-i18n="about.interests">Interests</dt><dd data-i18n="about.interestsV">Software development · AI · Finance · Sports</dd></div>
+            <div><dt data-i18n="glance.open">Open to</dt><dd data-i18n="glance.openV">Internships · Part-time jobs</dd></div>
+          </dl>
+          <button type="button" class="btn btn--outline btn--block" data-open-cv>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+            <span data-i18n="cta.viewCv">View my CV</span>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="section section--alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="projects.eyebrow">Projects</p>
+          <h2 class="section__title" id="projects-title" data-i18n="projects.title">Selected work</h2>
+          <p class="section__lead" data-i18n="projects.lead">A personal product online and ready for pilot schools, plus course projects in C#, Android and SQL Server.</p>
+        </div>
+
+        <!-- Featured: Lungeni -->
+        <article class="featured">
+          <div class="featured__text">
+            <p class="tag-row"><span class="tag tag--accent" data-i18n="lungeni.kind">Featured · Personal startup project</span></p>
+            <h3 class="featured__title">Lungeni</h3>
+            <p class="featured__lead" data-i18n="lungeni.lead">A web platform that runs a school day to day: enrolment, attendance, grades and report cards, school fees, timetables, homework and messages between school and parents.</p>
+
+            <div class="case">
+              <div class="case__item">
+                <h4 data-i18n="lungeni.problemT">The problem</h4>
+                <p data-i18n="lungeni.problem">Many schools in Kinshasa still manage grades, payments and attendance on paper. Parents get little visibility, and families mostly use phones on slow connections.</p>
+              </div>
+              <div class="case__item">
+                <h4 data-i18n="lungeni.solutionT">The solution</h4>
+                <p data-i18n="lungeni.solution">One platform with a portal for each role (principal, secretary, cashier, accountant, teacher, parent, student), built mobile-first and light enough for 3G, with secure access by role.</p>
+              </div>
+              <div class="case__item">
+                <h4 data-i18n="lungeni.roleT">My role</h4>
+                <p data-i18n="lungeni.role">Founder and lead developer: product vision, requirements, a 19-stage roadmap, data and security rules, testing and validation of every stage. Developed with an AI coding assistant (Claude Code).</p>
+              </div>
+              <div class="case__item">
+                <h4 data-i18n="lungeni.statusT">Status</h4>
+                <p data-i18n="lungeni.status">Deployed online and ready for a pilot with partner schools in Kinshasa. The source code is private.</p>
+              </div>
+            </div>
+
+            <ul class="chips" aria-label="Technologies">
+              <li>C#</li><li>ASP.NET Core</li><li>Blazor</li><li>SQL Server</li><li>Entity Framework Core</li><li>ASP.NET Identity</li><li>Azure</li>
+            </ul>
+
+            <div class="featured__cta">
+              <a class="btn btn--primary" href="https://app.lungeni.com" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="lungeni.visit">Visit the platform</span>
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
+              </a>
+              <button class="btn btn--outline" type="button" data-open-project="lungeni">
+                <span data-i18n="cta.gallery">See screenshots</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="featured__media">
+            <button class="shot shot--desktop" type="button" data-open-project="lungeni" data-index="0" aria-label="Enlarge screenshot">
+              <img src="assets/projets/lungeni-direction.jpg" alt="Lungeni principal dashboard: enrolled students, attendance rate, school fee collection" loading="lazy" data-i18n-alt="lungeni.alt1">
+            </button>
+            <button class="shot shot--phone" type="button" data-open-project="lungeni" data-index="2" aria-label="Enlarge screenshot">
+              <img src="assets/projets/lungeni-eleve.jpg" alt="Lungeni student home on a phone: homework to do, next class and today's timetable" loading="lazy" data-i18n-alt="lungeni.alt3">
+            </button>
+          </div>
+        </article>
+
+        <!-- Other projects -->
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true" data-i18n="filters.all">All</button>
+          <button type="button" class="filter" data-filter="software" aria-pressed="false" data-i18n="filters.software">Software (C#)</button>
+          <button type="button" class="filter" data-filter="mobile" aria-pressed="false" data-i18n="filters.mobile">Mobile</button>
+          <button type="button" class="filter" data-filter="database" aria-pressed="false" data-i18n="filters.database">Database</button>
+        </div>
+        <div class="project-grid" id="project-grid">
+          <!-- Cards are built by js/projects.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="skills.eyebrow">Skills</p>
+          <h2 class="section__title" id="skills-title" data-i18n="skills.title">Technologies &amp; tools</h2>
+          <p class="section__lead" data-i18n="skills.lead">What I use in my projects and courses.</p>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group">
+            <h3 class="skill-group__title">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg>
+              <span data-i18n="skills.languages">Languages</span>
+            </h3>
+            <ul class="chips chips--lg">
+              <li>C#</li><li>Java</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li><span>SQL (T-SQL)</span> <em class="chip-note" data-i18n="skills.learning">learning</em></li><li><span>Kotlin</span> <em class="chip-note" data-i18n="skills.learning">learning</em></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+              <span data-i18n="skills.frameworks">Frameworks &amp; data</span>
+            </h3>
+            <ul class="chips chips--lg">
+              <li>ASP.NET Core</li><li>Blazor</li><li>Entity Framework Core</li><li>SQL Server</li><li>.NET</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5Z"/></svg>
+              <span data-i18n="skills.tools">Tools</span>
+            </h3>
+            <ul class="chips chips--lg">
+              <li>Git</li><li>GitHub</li><li>Visual Studio</li><li>VS Code</li><li>Android Studio</li><li>SQL Server Management Studio</li><li>draw.io</li><li>Claude Code</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="skill-group__title">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h7M17.5 14v7"/></svg>
+              <span data-i18n="skills.concepts">Concepts</span>
+            </h3>
+            <ul class="chips chips--lg">
+              <li data-i18n="skills.c1">Object-oriented programming</li>
+              <li data-i18n="skills.c3">UML class diagrams</li>
+              <li data-i18n="skills.c4">Entity-relationship modelling</li>
+              <li data-i18n="skills.c5">Responsive, mobile-first design</li>
+              <li data-i18n="skills.c6">Role-based access &amp; security</li>
+            </ul>
+          </div>
+          <div class="skill-group skill-group--wide">
+            <h3 class="skill-group__title">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11a3 3 0 1 0 0-6M22 21c0-3-1.5-5-4-5.7"/></svg>
+              <span data-i18n="skills.soft">Professional skills</span>
+            </h3>
+            <ul class="chips chips--lg">
+              <li data-i18n="skills.p1">Customer service</li>
+              <li data-i18n="skills.p2">Administrative &amp; document management</li>
+              <li data-i18n="skills.p3">Project coordination</li>
+              <li data-i18n="skills.p4">IT troubleshooting</li>
+              <li data-i18n="skills.p5">Microsoft 365 (Word, Excel, Outlook, Teams)</li>
+              <li data-i18n="skills.p6">French &amp; English</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== JOURNEY ===================== -->
+    <section class="section section--alt" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="journey.eyebrow">Journey</p>
+          <h2 class="section__title" id="journey-title" data-i18n="journey.title">Education &amp; experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <p class="timeline__date" data-i18n="journey.e1d">Since May 2026</p>
+              <div class="timeline__body">
+                <h3 data-i18n="journey.e1t">College Diploma (DEC) – Computer Programming</h3>
+                <p class="timeline__where">Collège La Cité · Ottawa, ON</p>
+              </div>
+              <span class="pill pill--accent" data-i18n="journey.inProgress">In progress</span>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <p class="timeline__date" data-i18n="journey.e2d">Oct. 2025 – Feb. 2026</p>
+              <div class="timeline__body">
+                <h3 data-i18n="journey.e2t">Administrative Officer &amp; Project Coordinator</h3>
+                <p class="timeline__where">eQtech · Cape Town, South Africa</p>
+                <p data-i18n="journey.e2p">Planned and tracked project activities, conducted safety audits and inspections, prepared quotations and cost estimates.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <p class="timeline__date" data-i18n="journey.e3d">June 2025 – Sept. 2025</p>
+              <div class="timeline__body">
+                <h3 data-i18n="journey.e3t">Customer Service Attendant</h3>
+                <p class="timeline__where" data-i18n="journey.e3w">Total · Gas station</p>
+                <p data-i18n="journey.e3p">Welcomed customers, processed payments, dispensed fuel safely and strictly applied safety procedures.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <p class="timeline__date" data-i18n="journey.e4d">Jan. 2025 – Apr. 2025</p>
+              <div class="timeline__body">
+                <h3 data-i18n="journey.e4t">Intern</h3>
+                <p class="timeline__where">Airtel</p>
+                <p data-i18n="journey.e4p">Welcomed and directed customers, provided first-level support, and helped teams process and follow up on requests.</p>
+              </div>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <div class="timeline__card">
+              <p class="timeline__date" data-i18n="journey.e5d">High school</p>
+              <div class="timeline__body">
+                <h3 data-i18n="journey.e5t">State Diploma – Electronics</h3>
+                <p class="timeline__where" data-i18n="journey.e5w">Democratic Republic of the Congo</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+          <h2 class="section__title" id="contact-title" data-i18n="contact.title">Let's work together</h2>
+          <p class="section__lead" data-i18n="contact.lead">An internship, a part-time job or a project? Feel free to reach out.</p>
+        </div>
+
+        <div class="contact">
+          <form class="form" id="contact-form" novalidate>
+            <div class="field">
+              <label for="f-name" data-i18n="contact.name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="contact.namePh" placeholder="Your name">
+              <p class="field__error" id="f-name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-email" data-i18n="contact.email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="contact.emailPh" placeholder="you@example.com">
+              <p class="field__error" id="f-email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-message" data-i18n="contact.message">Message</label>
+              <textarea id="f-message" name="message" rows="5" required data-i18n-placeholder="contact.messagePh" placeholder="Tell me about your project or opportunity…"></textarea>
+              <p class="field__error" id="f-message-error" aria-live="polite"></p>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+              <span data-i18n="contact.send">Send message</span>
+            </button>
+            <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <ul class="contact-links">
+            <li>
+              <a class="contact-card" href="mailto:hilqyamupoyi08@gmail.com">
+                <svg class="icon contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <span><strong data-i18n="contact.emailLabel">Email</strong><span>hilqyamupoyi08@gmail.com</span></span>
+              </a>
+              <button class="copy-btn" type="button" data-copy="hilqyamupoyi08@gmail.com" aria-label="Copy email address" data-i18n-aria="contact.copy">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              </button>
+            </li>
+            <li>
+              <a class="contact-card" href="https://www.linkedin.com/in/hilqya-mupoyi-8a751142a" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill contact-card__icon"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.83v1.54h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.67 4.8 6.13V21h-4v-4.98c0-1.19-.02-2.72-1.66-2.72-1.66 0-1.92 1.3-1.92 2.63V21h-4V9.75Z"/></svg>
+                <span><strong>LinkedIn</strong><span>linkedin.com/in/hilqya-mupoyi</span></span>
+                <svg class="icon contact-card__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contact-card" href="https://github.com/RllyXM08" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="icon-fill contact-card__icon"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                <span><strong>GitHub</strong><span>github.com/RllyXM08</span></span>
+                <svg class="icon contact-card__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m0-6L10 14"/></svg>
+              </a>
+            </li>
+            <li>
+              <button class="contact-card" type="button" data-open-cv>
+                <svg class="icon contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+                <span><strong data-i18n="contact.cvLabel">Résumé (PDF)</strong><span data-i18n="contact.cvSub">View or download – English and French</span></span>
+                <svg class="icon contact-card__ext" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Hilqya M. Kabemba</p>
+      <p class="footer__muted" data-i18n="footer.made">Designed and built with HTML, CSS and JavaScript.</p>
+      <a href="#top" class="footer__top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ===================== PROJECT DIALOG ===================== -->
+  <dialog class="modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" id="modal-close" aria-label="Close" data-i18n-aria="modal.close">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal__content" id="modal-content"></div>
+    </div>
+  </dialog>
+
+  <!-- ===================== CV VIEWER ===================== -->
+  <dialog class="modal modal--cv" id="cv-modal" aria-labelledby="cv-title">
+    <div class="cv-viewer">
+      <div class="cv-viewer__bar">
+        <h3 class="cv-viewer__title" id="cv-title" data-i18n="cv.title">My CV</h3>
+        <div class="cv-viewer__langs" role="group" aria-label="CV language">
+          <button type="button" class="filter" data-cv-lang="en">English</button>
+          <button type="button" class="filter" data-cv-lang="fr">Français</button>
+        </div>
+        <a class="btn btn--primary btn--sm" id="cv-download" href="assets/cv/CV_Hilqya_Kabemba_Mupoyi_EN.pdf" download>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+          <span data-i18n="cv.download">Download</span>
+        </a>
+        <button class="modal__close cv-viewer__close" type="button" id="cv-close" aria-label="Close" data-i18n-aria="modal.close">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <iframe class="cv-viewer__frame" id="cv-frame" title="CV" src="about:blank"></iframe>
+    </div>
+  </dialog>
+
+  <script src="js/i18n.js?v=9"></script>
+  <script src="js/projects.js?v=9"></script>
+  <script src="js/main.js?v=9"></script>
+</body>
+</html>
